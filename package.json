@@ -1,0 +1,36 @@
+{
+  "name": "switchyard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "demo": "node scripts/demo.mjs",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --test test/engine.test.ts test/worker.test.ts test/store.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "big-integer": "^1.6.52",
+    "next": "^16.5.3",
+    "qrcode-generator": "^2.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "telegram": "^2.26.22"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "typescript": "^7.1.2"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "license": "MIT",
+  "description": "Self-hosted Telegram forwarder with a phone-friendly switch and detailed rules.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/23f3003492/switchyard.git"
+  }
+}
